@@ -14,6 +14,5 @@ Our topic proposal for Milestone 1 of our Project for CS55 - Security & Privacy 
 ## Cites:
 [AWS Shield](https://aws.amazon.com/shield/)
 [AWS WAF](https://aws.amazon.com/waf/)
-[Cloudflare](https://www.cloudflare.com/)
 [DDoS Protection](https://aws.amazon.com/shield/ddos-attack-protection/)
 [Canadian centre for cybersecurity](https://www.cyber.gc.ca/en/guidance/defending-against-distributed-denial-service-ddos-attacks-itsm80110)
