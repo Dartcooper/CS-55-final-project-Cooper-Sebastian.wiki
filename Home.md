@@ -1,2 +1,2 @@
-CS 55 Final Project --- Cooper & Sebastian wiki!
-
+# CS 55 Final Project
+## Sebastian Frazier & Cooper Laporte
