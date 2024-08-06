@@ -36,8 +36,7 @@
 # Task 2
 
 #### 1. Set up a Virtual Private Cloud
-- Added security and workflow
-- Create CIDR Block
+- Create/determine CIDR Block
 
 #### 2. Create a public subnet
 
