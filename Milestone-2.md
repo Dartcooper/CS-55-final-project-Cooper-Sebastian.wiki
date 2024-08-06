@@ -33,6 +33,33 @@
 #### Content Delivery Network (CDN)
 - **CloudFront (CDN)**: Delivers static and dynamic web content quickly to users by caching copies of the content at edge locations around the world.
 
-
-
 # Task 2
+
+#### 1. Set up a Virtual Private Cloud
+- Added security and workflow
+- Create CIDR Block
+
+#### 2. Create a public subnet
+
+- Define IP ranges
+- Set up Elastic Load Balancer with AWS resources 
+- Configure listeners and target groups for ELB
+- Launch EC2 instance for public web app
+- Install Apache for website server
+- Configure AWS WAF for website
+- Configure AWS Shield to work against DDoS attacks
+- Configure cloudfront to enable delivery of website content to viewers
+
+#### 3. Create a private subnet
+- Define IP ranges/firewall, should be highly limited to prevent access for private resources
+- Create a NAT gateway in the public subnet --> route all traffic going into private subnet to the NAT gateway
+- Launch EC2 Linux server for pivate subnet
+
+#### 4. Storage
+- Setup a Relational Database Server for securely managing waivers and memberships 
+- Create an S3 bucket for storing content like images of our gym
+
+#### 5. Security
+- Define Identity and Access Management roles for employees and departments, configure firewalls and permissions appropriately
+- Design security groups to control inbound/outbound traffic
+- Set up Cloudwatch to monitor resources and log potential attacks.
