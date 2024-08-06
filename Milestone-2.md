@@ -46,6 +46,8 @@
 - Configure listeners and target groups for ELB
 - Launch EC2 instance for public web app
 - Install Apache for website server
+- launch backup EC2 instance for traffic handling and redundancy, repeat Apache installation.
+- Define security group for managing EC2 instances and establishing permissions/firewalling.
 - Configure AWS WAF for website
 - Configure AWS Shield to work against DDoS attacks
 - Configure cloudfront to enable delivery of website content to viewers
