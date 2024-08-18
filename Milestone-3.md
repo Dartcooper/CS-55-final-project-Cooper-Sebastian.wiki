@@ -33,3 +33,11 @@ With all the pieces of our environment connected and established, the next steps
 
 <img width="1440" alt="Screenshot 2024-08-18 at 3 48 54 PM" src="https://github.com/user-attachments/assets/3ef970ae-e329-47ab-be53-cb96430fa6a6">
 <img width="1440" alt="Screenshot 2024-08-18 at 3 53 54 PM" src="https://github.com/user-attachments/assets/b9602716-eb3f-4d2c-9c7d-068a8e4f294b">
+
+> The websites work:
+<img width="1440" alt="Screenshot 2024-08-18 at 4 07 14 PM" src="https://github.com/user-attachments/assets/2dfd1d34-9097-4fd2-a009-3bddc0e70b9c">
+<img width="1440" alt="Screenshot 2024-08-18 at 4 07 22 PM" src="https://github.com/user-attachments/assets/c0548555-8354-4935-837b-00c1e3180d2e">
+
+> The S3 bucket/encryption works:
+<img width="1440" alt="Screenshot 2024-08-18 at 4 08 40 PM" src="https://github.com/user-attachments/assets/cdad9ac9-d410-4a00-b3b3-049514c8ba33">
+<img width="1143" alt="Screenshot 2024-08-18 at 4 08 48 PM" src="https://github.com/user-attachments/assets/2ba44bec-15d3-4620-849b-60cababb62cc">
