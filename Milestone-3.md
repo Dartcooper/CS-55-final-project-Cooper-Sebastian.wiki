@@ -28,3 +28,8 @@
 <img width="1160" alt="Screenshot 2024-08-18 at 3 40 17 PM" src="https://github.com/user-attachments/assets/ec670256-fe09-44dc-811e-010e898c73c6">
 
 ### Testing
+With all the pieces of our environment connected and established, the next steps simply ensure functionality.
+> Installing apache web servers on both ec2 instances:
+
+<img width="1440" alt="Screenshot 2024-08-18 at 3 48 54 PM" src="https://github.com/user-attachments/assets/3ef970ae-e329-47ab-be53-cb96430fa6a6">
+<img width="1440" alt="Screenshot 2024-08-18 at 3 53 54 PM" src="https://github.com/user-attachments/assets/b9602716-eb3f-4d2c-9c7d-068a8e4f294b">
