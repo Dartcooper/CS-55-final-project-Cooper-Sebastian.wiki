@@ -17,6 +17,7 @@
 <img width="1197" alt="Screenshot 2024-08-18 at 3 33 40 PM" src="https://github.com/user-attachments/assets/9c87885a-24b6-45b0-b7e6-99631d1436cf">
 > Configure Target Group for ELB
 <img width="1169" alt="Screenshot 2024-08-18 at 3 34 23 PM" src="https://github.com/user-attachments/assets/d34f268c-704f-46c6-8b8d-68b65b061419">
+Note: ELB itself is not setup YET. We will establish this as part of our anti-DDOS strategy for the next milestone using AWS Shield and AWS WAF services. We have layed the foundation for ELB using the target group as of now and connected the target group to our VPC.
 
 #### Step 3
 > Create S3 bucket for file management
